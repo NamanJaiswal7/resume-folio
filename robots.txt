@@ -1,0 +1,8 @@
+# Robots.txt for Resume Portfolio
+# Update the sitemap URL after deployment
+
+User-agent: *
+Allow: /
+
+# After deploying, update this URL
+# Sitemap: https://your-domain.com/sitemap.xml

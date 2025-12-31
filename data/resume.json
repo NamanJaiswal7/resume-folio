@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "theme": "dark",
+    "siteUrl": "https://namankumar.dev",
+    "language": "en",
+    "twitterHandle": "@namankumar",
+    "ogImage": "/og-image.png"
+  },
+  "header": {
+    "name": "Naman Kumar",
+    "roles": [
+      "Full Stack Engineer",
+      "Backend Engineer",
+      "Frontend Engineer"
+    ],
+    "tagline": "4+ years architecting high-scale systems serving 1 billion+ monthly active users",
+    "photo": "https://media.licdn.com/dms/image/v2/D4D03AQHW57anPuMk5w/profile-displayphoto-crop_800_800/B4DZthUZNaGUAI-/0/1766864295386?e=1769040000&v=beta&t=mskpz61v4TagniYUQybavx70u9kKEYmMR_L20ZEmVlw",
+    "location": "Vilnius, Lithuania (EU)",
+    "email": "namankumar.lt7@gmail.com",
+    "phone": "+37060363851",
+    "social": {
+      "linkedin": "https://linkedin.com/in/namanjaiswal07",
+      "github": "https://github.com/namanjaiswal7",
+      "website": "https://namankumar.dev"
+    }
+  },
+  "about": {
+    "summary": "Senior Full Stack Engineer with 4+ years of experience architecting high-scale systems serving 1 billion+ monthly active users. Specialist in optimizing frontend performance (React/Redux) and designing secure, scalable backend infrastructure (Node.js/AWS). Proven engineering leader who has mentored 10+ developers, conducted 50+ technical interviews, and driven architectural decisions for global SaaS products. Currently based in Vilnius, Lithuania, and available for full-time opportunities."
+  },
+  "experience": [
+    {
+      "company": "Helpshift",
+      "role": "Software Engineer",
+      "location": "Remote (US)",
+      "duration": "Jul 2023 – May 2025",
+      "highlights": [
+        "Spearheaded frontend architecture for a high-traffic SaaS product serving 1B+ monthly active users, making critical technical decisions on Redux state management and build optimization",
+        "Delivered the inaugural web chat product, optimizing build systems with Babel for ES6+ compatibility and driving rapid customer feedback iterations",
+        "Collaborated with product and design teams to launch WCAG 2.1 compliant Agent and Admin dashboards, supporting 100M+ monthly conversations",
+        "Implemented AI-powered integration to translate FAQs (including HTML/styles) into multiple languages, enhancing global accessibility",
+        "Built a robust monitoring and logging system in Kibana for the frontend SSG application, improving error tracking and resolution",
+        "Mentored 10+ engineers and restructured the hiring process, conducting 50+ technical interviews to scale the team"
+      ]
+    },
+    {
+      "company": "Source.one",
+      "role": "SDE - I",
+      "location": "Pune, MH",
+      "duration": "Jul 2022 – Jul 2023",
+      "highlights": [
+        "Pioneered the development of a custom internal project management tool, achieving a 100% migration rate from Jira and eliminating significant third-party licensing costs",
+        "Engineered backend APIs using Node.js to streamline frontend-backend communication, reducing response latency by 20%",
+        "Developed a Freight Request System to automate logistics changes and integrated webhooks (Zoho, Zeptomail), increasing communication efficiency by 25%",
+        "Architected a complete Role-Based Access Control (RBAC) module to securely manage user permissions and system access"
+      ]
+    },
+    {
+      "company": "Infosys",
+      "role": "Digital Specialist Engineer",
+      "location": "Bangalore, KA",
+      "duration": "May 2021 – Jul 2022",
+      "highlights": [
+        "Developed a full-stack internal \"Occupancy Space\" application to visualize office space utilization for global employees, using React.js and Express",
+        "Executed complex ETL pipelines using PySpark to process data from the corporate Data Warehouse",
+        "Designed and implemented RESTful APIs in Node.js to support the data strategy team's initiatives"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "DivineSky",
+      "description": "Custom e-commerce platform and admin dashboard, migrating legacy infrastructure from WIX to a self-managed, scalable codebase. Includes secure payment gateway integration and inventory management.",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Stripe"
+      ],
+      "link": "https://github.com/namankumar/divinesky"
+    },
+    {
+      "name": "GLC – Gita Leadership Contest",
+      "description": "High-traffic digital platform (Web & Mobile) to host a contest for 2 million+ users, ensuring zero downtime during high-concurrency quiz submissions.",
+      "tech": [
+        "TypeScript",
+        "React.js",
+        "Flutter",
+        "Node.js",
+        "AWS",
+        "YugabyteDB",
+        "Docker"
+      ],
+      "link": "https://github.com/namankumar/glc"
+    },
+    {
+      "name": "Chit & Chat",
+      "description": "Real-time messaging application utilizing Socket.io for instant, bi-directional communication with live typing indicators. JWT authentication and persistent chat history.",
+      "tech": [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Socket.IO",
+        "MongoDB",
+        "TailwindCSS"
+      ],
+      "link": "https://github.com/namankumar/chit-chat"
+    }
+  ],
+  "skills": {
+    "primary": [
+      "JavaScript/TypeScript",
+      "React.js & Next.js",
+      "Node.js & Express",
+      "Python (PySpark)",
+      "MongoDB & PostgreSQL",
+      "AWS & Docker"
+    ],
+    "secondary": [
+      "Flutter & React Native",
+      "GraphQL & REST APIs",
+      "Redis & Cassandra",
+      "Jenkins & CI/CD",
+      "Jest & Playwright",
+      "System Design"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Vilnius Gediminas Technical University",
+      "degree": "MS Computer Science (Evening classes)",
+      "year": "2025 – Present",
+      "achievements": [
+        "Currently pursuing in Vilnius, Lithuania (EU)"
+      ]
+    },
+    {
+      "institution": "Haldia Institute of Technology",
+      "degree": "Bachelors in Electrical Engineering",
+      "year": "2016 – 2020",
+      "achievements": [
+        "Graduated with 7.96 GPA"
+      ]
+    }
+  ]
+}

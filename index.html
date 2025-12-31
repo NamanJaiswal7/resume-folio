@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Base meta tags - Dynamic ones injected by JS -->
+  <title>Resume Portfolio</title>
+  <meta name="description" content="Professional portfolio and resume">
+  <meta name="robots" content="index, follow">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Theme Switcher -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+      <i data-lucide="sun" class="theme-toggle__icon theme-toggle__icon--light"></i>
+      <i data-lucide="moon" class="theme-toggle__icon theme-toggle__icon--dark"></i>
+    </button>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero" role="banner">
+      <div class="hero__content">
+        <div id="hero-photo" class="hero__photo-wrapper"></div>
+        <h1 id="hero-name" class="hero__name"></h1>
+        <p id="hero-title" class="hero__title" role="doc-subtitle"></p>
+        <p id="hero-tagline" class="hero__tagline"></p>
+        <div id="hero-contact" class="hero__contact"></div>
+        <nav id="hero-social" class="hero__social" aria-label="Social media links"></nav>
+      </div>
+    </header>
+
+    <main class="main" role="main">
+      <!-- About Section -->
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section__title">
+          <i data-lucide="user" class="section__icon" aria-hidden="true"></i>
+          About
+        </h2>
+        <p id="about-content" class="about__content"></p>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" class="section__title">
+          <i data-lucide="briefcase" class="section__icon" aria-hidden="true"></i>
+          Experience
+        </h2>
+        <div id="experience-list" class="experience-list"></div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section__title">
+          <i data-lucide="folder-git-2" class="section__icon" aria-hidden="true"></i>
+          Projects
+        </h2>
+        <div id="projects-list" class="projects-list"></div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section__title">
+          <i data-lucide="sparkles" class="section__icon" aria-hidden="true"></i>
+          Skills
+        </h2>
+        <div id="skills-content" class="skills-content"></div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section" aria-labelledby="education-heading">
+        <h2 id="education-heading" class="section__title">
+          <i data-lucide="graduation-cap" class="section__icon" aria-hidden="true"></i>
+          Education
+        </h2>
+        <div id="education-list" class="education-list"></div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer" role="contentinfo">
+      <p>© <span id="current-year"></span> • Built with <i data-lucide="heart" class="footer__heart"></i></p>
+    </footer>
+  </div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+
+</html>
